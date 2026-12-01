@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src {{cspSource}};">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{displayName}}</title>
+  <link rel="stylesheet" href="{{stylesheetUri}}">
+</head>
+<body>
+  <h1>{{displayName}}</h1>
+  <dl class="meta">
+    <dt>Plugin ID</dt><dd><code>{{pluginId}}</code></dd>
+    <dt>Plugin version</dt><dd>{{pluginVersion}}</dd>
+    <dt>LORE schema</dt><dd>{{formatVersion}}</dd>
+    <dt>Package kind</dt><dd>{{packageKind}}</dd>
+  </dl>
+  <h2>Dependencies</h2>
+  {{dependencies}}
+  <h2>Records ({{recordCount}})</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Type</th><th>Logical ID</th><th>Overrides</th><th>Payload</th></tr></thead>
+    <tbody>{{records}}</tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,70 @@
+body {
+  color: var(--vscode-foreground);
+  background: var(--vscode-editor-background);
+  font-family: var(--vscode-font-family);
+  padding: 0 1.5rem 2rem;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1rem;
+}
+
+.meta dt,
+.muted {
+  color: var(--vscode-descriptionForeground);
+}
+
+.meta dd {
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 0.75rem;
+}
+
+th,
+td {
+  border: 1px solid var(--vscode-panel-border);
+  padding: 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--vscode-editorWidget-background);
+}
+
+code,
+pre {
+  font-family: var(--vscode-editor-font-family);
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 32rem;
+  overflow: auto;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--vscode-textLink-foreground);
+}
+
+.error-page {
+  color: var(--vscode-errorForeground);
+  padding: 1rem;
+}
+
+.error-page p {
+  white-space: pre-wrap;
+}

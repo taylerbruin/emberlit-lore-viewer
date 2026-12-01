@@ -12,3 +12,8 @@ It displays the package manifest, dependencies, and records, including formatted
 4. In the new VS Code window, open an `.lore` file and select **LORE Package Viewer** if prompted.
 
 Do not run `dist/extension.js` with Node.js or Code Runner. The `vscode` module is provided by the Extension Host and is not available in a regular Node process. The package viewer is read-only; edit source content and regenerate packages rather than editing the compiled database in place.
+
+## Design
+
+The proposed multi-plugin composition rules and implementation plan are
+documented in [Multi-plugin Composition Design](./docs/plugin-composition-design.md).
